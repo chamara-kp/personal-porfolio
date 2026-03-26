@@ -14,10 +14,10 @@ const Hero = () => {
       <div className="container mx-auto px-10 flex py-4    flex-col md:flex-row items-center justify-between">
         {/**left side*/}
         <div className="md:w-1/2 mb-10 md:mb-0">
-          <h1 className=" text-4xl md:text-6xl font-bold mb-4">
+          <h1 className=" text-3xl md:text-4xl font-bold mb-4">
             Hi, I'm <span className="text-purple-800">Pethum Chamara</span>
           </h1>
-          <h2 className="text-2xl md:text-4xl font-semibold mb-6 ">
+          <h2 className="text-xl md:text-2xl font-semibold mb-6 ">
             Web Development & Digital Marketing
           </h2>
           <p className="text-lg text-gray-300 mb-8">
