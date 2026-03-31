@@ -1,105 +1,114 @@
-import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt, FaTools, FaNodeJs, FaStripe, FaVuejs, FaFire, FaDatabase, FaCloud, FaRobot } from 'react-icons/fa';
+import {
+  FaLightbulb,
+  FaPaintBrush,
+  FaReact,
+  FaServer,
+  FaMobileAlt,
+  FaTools,
+  FaNodeJs,
+  FaStripe,
+  FaVuejs,
+  FaFire,
+  FaDatabase,
+  FaCloud,
+  FaRobot,
+  FaVideo,
+} from "react-icons/fa";
 
-import profileImg from '../assets/profile.avif';
-import projectImg1 from '../assets/project1.avif';
-import projectImg2 from '../assets/project2.avif';
-import projectImg3 from '../assets/project3.avif';
-import projectImg4 from '../assets/project4.avif';
-import projectImg5 from '../assets/project5.avif';
-import projectImg6 from '../assets/project6.avif';
-
+import profileImg from "../assets/profile.avif";
+import projectImg1 from "../assets/project1.avif";
+import projectImg2 from "../assets/project2.avif";
+import projectImg3 from "../assets/project3.avif";
+import projectImg4 from "../assets/project4.avif";
+import projectImg5 from "../assets/project5.avif";
+import projectImg6 from "../assets/project6.avif";
 
 export const assets = {
-    profileImg,
-}
-
-
-export const aboutInfo = [
-    {
-      icon: FaLightbulb,
-      title: 'Innovative',
-      description: 'I love creating unique solutions to complex problems with cutting-edge technologies.',
-      color: 'text-purple'
-    },
-    {
-      icon: FaPaintBrush,
-      title: 'Design Oriented',
-      description: 'Beautiful design and user experience are at the heart of everything I create.',
-      color: 'text-pink'
-    },
-    {
-      icon: FaCode,
-      title: 'Clean Code',
-      description: 'I write maintainable, efficient code following best practices and modern patterns.',
-      color: 'text-blue'
-    }
-  ];
-
-
+  profileImg,
+};
 
 export const skills = [
   {
-    title: 'Frontend Development',
+    title: "Frontend Development",
     icon: FaReact,
-    description: 'Building responsive and interactive user interfaces with modern frameworks.',
-    tags: ['React', 'Vue.js', 'Angular', 'TypeScript']
+    description:
+      "Building modern, responsive, and user-friendly interfaces using latest web technologies.",
+    tags: ["React", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"],
   },
   {
-    title: 'Backend Development',
+    title: "Backend Development",
     icon: FaServer,
-    description: 'Creating robust server-side applications and RESTful APIs.',
-    tags: ['Node.js', 'Express', 'Django', 'Laravel']
+    description:
+      "Developing scalable backend systems, APIs, and handling server-side logic efficiently.",
+    tags: ["Node.js", "Express.js", "REST APIs", "Authentication"],
   },
   {
-    title: 'Database Management',
+    title: "Database Management",
     icon: FaDatabase,
-    description: 'Designing and optimizing databases for performance and scalability.',
-    tags: ['MongoDB', 'PostgreSQL', 'MySQL', 'Firebase']
+    description:
+      "Designing and managing databases with focus on performance, security, and scalability.",
+    tags: ["MongoDB", "MySQL", "Firebase"],
   },
   {
-    title: 'Mobile Development',
-    icon: FaMobileAlt,
-    description: 'Building cross-platform mobile applications with modern tools.',
-    tags: ['React Native', 'Flutter', 'Ionic', 'Swift']
+    title: "Digital Marketing",
+    icon: FaLightbulb,
+    description:
+      "Creating strategies to grow brands through social media, content marketing, and SEO.",
+    tags: ["SEO", "Social Media Marketing", "Content Creation", "Analytics"],
   },
   {
-    title: 'Cloud & DevOps',
-    icon: FaCloud,
-    description: 'Deploying and managing applications in cloud environments.',
-    tags: ['AWS', 'Docker', 'Kubernetes', 'CI/CD']
+    title: "Video Editing",
+    icon: FaVideo,
+    description:
+      "Creating engaging video content using professional editing tools for social media and marketing.",
+    tags: [
+      "Adobe Premiere Pro",
+      "After Effects",
+      "CapCut",
+      "Short-form Content",
+    ],
   },
   {
-    title: 'Tools & Technologies',
+    title: "UI/UX Design",
+    icon: FaPaintBrush,
+    description:
+      "Designing clean and engaging user experiences with modern UI principles and tools.",
+    tags: ["Figma", "Canva", "User Experience", "Wireframing"],
+  },
+  {
+    title: "Tools & Technologies",
     icon: FaTools,
-    description: 'Essential tools and technologies I use in my development workflow.',
-    tags: ['Git & GitHub', 'Webpack', 'Figma', 'Jest']
-  }
+    description:
+      "Using essential development tools to improve workflow, collaboration, and productivity.",
+    tags: ["Git", "GitHub", "VS Code", "Postman"],
+  },
 ];
-
-
 
 export const projects = [
   {
     title: "E-Commerce Platform",
-    description: "A full-featured online store with shopping cart, user authentication, and payment processing.",
+    description:
+      "A full-featured online store with shopping cart, user authentication, and payment processing.",
     image: projectImg1,
     tech: ["React", "Node.js", "MongoDB", "Stripe"],
-    icons: [FaReact, FaNodeJs, FaDatabase , FaStripe],
+    icons: [FaReact, FaNodeJs, FaDatabase, FaStripe],
     demo: "#",
     code: "#",
   },
   {
     title: "Task Management App",
-    description: "A productivity application with drag-and-drop functionality and real-time updates.",
+    description:
+      "A productivity application with drag-and-drop functionality and real-time updates.",
     image: projectImg2,
     tech: ["Vue.js", "Firebase", "Tailwind CSS", "WebSockets"],
-    icons: [FaVuejs, FaFire, FaCloud , FaDatabase],
+    icons: [FaVuejs, FaFire, FaCloud, FaDatabase],
     demo: "#",
     code: "#",
   },
   {
     title: "Fitness Tracker",
-    description: "A mobile app for tracking workouts, nutrition, and health metrics.",
+    description:
+      "A mobile app for tracking workouts, nutrition, and health metrics.",
     image: projectImg3,
     tech: ["React Native", "GraphQL", "MySQL", "Chart.js"],
     icons: [FaReact, FaDatabase],
@@ -108,7 +117,8 @@ export const projects = [
   },
   {
     title: "Portfolio Website",
-    description: "A personal portfolio to showcase projects, skills, and blogs with dark/light mode support.",
+    description:
+      "A personal portfolio to showcase projects, skills, and blogs with dark/light mode support.",
     image: projectImg4,
     tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Markdown"],
     icons: [FaReact, FaCloud],
@@ -117,48 +127,49 @@ export const projects = [
   },
   {
     title: "Chat App",
-    description: "A real-time chat application with group messaging, emojis, and file sharing.",
+    description:
+      "A real-time chat application with group messaging, emojis, and file sharing.",
     image: projectImg5,
     tech: ["Socket.IO", "React", "Node.js", "MongoDB"],
-    icons: [FaReact, FaNodeJs, FaDatabase ],
+    icons: [FaReact, FaNodeJs, FaDatabase],
     demo: "#",
     code: "#",
   },
   {
     title: "AI Image Generator",
-    description: "Generate images using AI prompts powered by OpenAI's DALL·E model and Cloudinary.",
+    description:
+      "Generate images using AI prompts powered by OpenAI's DALL·E model and Cloudinary.",
     image: projectImg6,
     tech: ["React", "OpenAI API", "Cloudinary", "Tailwind CSS"],
     icons: [FaRobot, FaReact, FaCloud],
     demo: "#",
     code: "#",
-  }
+  },
 ];
-
 
 export const workData = [
   {
-    role: "Senior Frontend Developer",
-    company: "TechCorp Inc.",
-    duration: "2020 - Present",
+    role: "Frontend Developer",
+    company: "Freelance / Personal Projects",
+    duration: "2023 - Present",
     description:
-      "Leading frontend development for enterprise clients, implementing modern frameworks, and mentoring junior developers.",
-    color: "purple"
+      "Building responsive websites and modern web applications while continuously improving development skills.",
+    color: "purple",
   },
   {
-    role: "Web Developer",
-    company: "Digital Solutions LLC",
-    duration: "2018 - 2020",
+    role: "Digital Marketing Creator",
+    company: "Self Practice",
+    duration: "2021 - Present",
     description:
-      "Developed and maintained web applications for various clients, focusing on responsive design and performance optimization.",
-    color: "pink"
+      "Creating social media content, running campaigns, and learning marketing strategies to grow online presence.",
+    color: "pink",
   },
   {
-    role: "Junior Developer",
-    company: "StartUp Ventures",
-    duration: "2016 - 2018",
+    role: "Student - Computer Science",
+    company: "University",
+    duration: "2022 - Present",
     description:
-      "Started my career building basic websites and gradually took on more complex projects as I expanded my skill set.",
-    color: "blue"
-  }
+      "Learning core computer science concepts, programming, and software development practices.",
+    color: "blue",
+  },
 ];
